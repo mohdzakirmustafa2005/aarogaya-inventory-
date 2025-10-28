@@ -1,0 +1,5 @@
+{
+  "name": "Arogya Inventory",
+  "description": "An advanced Medical Tablets Inventory Management System designed for Indian medical stores, clinics, and distributors. It helps manage tablet stock, suppliers, sales, purchases, expiry dates, and GST billing.",
+  "requestFramePermissions": []
+}
